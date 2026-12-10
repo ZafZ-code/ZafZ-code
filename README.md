@@ -105,7 +105,7 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ZafZ-code&theme=tokyo-night&hide_border=true&area=true" />
+  <img width="100%" src="https://github-readme-activity-graph1-h5oi.vercel.app/graph?username=ZafZ-code&theme=tokyo-night&hide_border=true&area=true" />
 </p>
 
 ---
